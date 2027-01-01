@@ -1,0 +1,17 @@
+{
+  "uuid": "a769c22ad6e331608fa2a74514011bf0",
+  "name": "birdbub",
+  "rankings": {
+    "sword": {
+      "tier": 3,
+      "pos": 0,
+      "peak_tier": 3,
+      "peak_pos": 0,
+      "attained": 1700000000,
+      "retired": false
+    }
+  },
+  "overall": 10,
+  "points": 10,
+  "region": "AS"
+}
